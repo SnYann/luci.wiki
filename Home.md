@@ -10,4 +10,4 @@ LuCI成立于2008年3月，作为“FFLuCI”，作为从OpenWrt Whiterussian到
 LuCI是一个开放和独立的项目。欢迎大家贡献
 
 ## 最新
-该LUCI源已被移动到https://github.com/openwrt/luci，版权属于openwrt组织。
+该LUCI源已被移动到https://github.com/openwrt/luci ，版权属于openwrt组织。
